@@ -1,0 +1,79 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--mantle);
+    padding: 20px 10px;
+}
+
+/* Logo */
+.header a.logo {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px;
+}
+
+.header a.logo img {
+    display: block;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+/* Hamburger */
+.hamburger {
+    margin-left: auto;
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Sidebar */
+.sidenav {
+    height: 100vh;
+    width: 0;
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    right: 0;
+    background-color: var(--base);
+    overflow-x: hidden;
+    transition: width 0.5s ease;
+    padding-top: 60px;
+    box-sizing: border-box;
+}
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: var(--subtext0);
+    display: block;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.sidenav a:hover {
+    color: var(--text);
+}
+
+.sidenav a.active {
+    color: var(--lavender);
+}
+
+/* Close button */
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 36px;
+    color: var(--text);
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}

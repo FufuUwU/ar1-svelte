@@ -1,0 +1,22 @@
+
+footer {
+    min-height: 50px;
+    background-color: var(--mantle);
+    color: var(--subtext1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.copyright {
+    justify-content: left;
+}
+
+.ai {
+    margin-left: auto;
+}
+
+footer .ai img {
+    width: 130px;
+}
