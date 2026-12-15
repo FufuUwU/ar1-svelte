@@ -3,7 +3,7 @@
 @import url("header.css");
 
 body {
-    font-family: "Bricolage Grotesque", sans-serif;
+    font-family: "Bricolage Grotesque", sans-serif, monospace;
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
