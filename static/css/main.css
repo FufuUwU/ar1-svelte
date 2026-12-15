@@ -1,0 +1,29 @@
+
+@import url("colours.css");
+@import url("footer.css");
+@import url("header.css");
+
+body {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+
+    min-height: 100vh;
+    margin: 0;
+
+    background-color: var(--base);
+    color: var(--text);
+
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    padding: 12px;
+    font-size: 18px;
+    line-height: 25px;
+    border-radius: 4px;
+}

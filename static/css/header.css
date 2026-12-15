@@ -1,0 +1,55 @@
+
+.header {
+    overflow: hidden;
+    background-color: var(--mantle);
+    padding: 20px 10px;
+}
+
+/* Header links */
+.header a {
+    float: left;
+    color: var(--text);
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 25px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Logo */
+.header a.logo {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* Hover */
+.header a:hover {
+    background-color: var(--surface1);
+    color: var(--rosewater);
+}
+
+/* Active link */
+.header a.active {
+    background-color: var(--mauve);
+    color: var(--base);
+}
+
+/* Right-aligned links */
+.header-right {
+    float: right;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 500px) {
+    .header a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+
+    .header-right {
+        float: none;
+    }
+}
