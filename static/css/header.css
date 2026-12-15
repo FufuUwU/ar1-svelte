@@ -1,13 +1,19 @@
 
 .header {
-    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
     background-color: var(--mantle);
     padding: 20px 10px;
 }
 
 /* Header links */
 .header a {
-    float: left;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
     color: var(--text);
     text-align: center;
     padding: 12px;
@@ -20,8 +26,17 @@
 
 /* Logo */
 .header a.logo {
-    font-size: 30px;
-    font-weight: 800;
+    padding: 4px;
+}
+
+
+
+/* Logo image */
+.header a.logo img {
+    display: block;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
 }
 
 /* Hover */
@@ -38,18 +53,22 @@
 
 /* Right-aligned links */
 .header-right {
-    float: right;
+    display: flex;
+    align-items: center;
+    gap: 0;
 }
 
 /* Responsive layout */
 @media screen and (max-width: 500px) {
+    .header {
+        flex-wrap: wrap;
+    }
+
     .header a {
-        float: none;
-        display: block;
         text-align: left;
     }
 
     .header-right {
-        float: none;
+        flex-wrap: wrap;
     }
 }
