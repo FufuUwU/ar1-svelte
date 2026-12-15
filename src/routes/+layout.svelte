@@ -1,13 +1,16 @@
 <script lang="ts">
-    import favicon from '#lib/assets/favicon.svg';
+    import "#lib/css/main.css";
+
     import type { LayoutProps } from './$types';
     import { openNav, closeNav } from '#lib/index';
 
     let { children }: LayoutProps = $props();
+
 </script>
 
 <svelte:head>
-    <link rel="icon" href={favicon} />
+    <link rel="icon" href="/m/Columbina_Avatar.webp"/>
+    <title>Ari</title>
 </svelte:head>
 
 <div class="backdrop"></div>
