@@ -1,1 +1,7 @@
-// place files you want to import through the `#lib` alias in this folder.
+export function openNav() {
+    document.getElementById("mySidenav")!.style.width = "250px";
+}
+
+export function closeNav() {
+    document.getElementById("mySidenav")!.style.width = "0";
+}
